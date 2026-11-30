@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07152f">
+<title>Mis XV · Valentina</title>
+<style>
+:root{--navy:#06132b;--navy2:#0b2042;--gold:#e8ca7b;--gold2:#b89142;--cream:#fff4d7}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--cream);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 50% 25%,#19365e 0,#0b2042 38%,#06132b 78%);overflow-x:hidden}
+.sky{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.star{position:absolute;width:2px;height:2px;border-radius:50%;background:#ffe8a6;box-shadow:0 0 7px 2px #e8ca7b;animation:twinkle 3s infinite ease-in-out}
+@keyframes twinkle{0%,100%{opacity:.25;transform:scale(.7)}50%{opacity:1;transform:scale(1.5)}}
+.page{position:relative;z-index:1;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:34px 16px}
+.invite{width:min(100%,520px);position:relative;text-align:center;padding:48px 28px 38px;border:1px solid rgba(232,202,123,.65);outline:1px solid rgba(232,202,123,.2);outline-offset:8px;background:linear-gradient(160deg,rgba(9,27,57,.91),rgba(4,14,32,.94));box-shadow:0 24px 80px #0008;border-radius:4px}
+.invite:before,.invite:after{content:"✦";position:absolute;color:var(--gold);font-size:22px}
+.invite:before{top:15px;left:17px}.invite:after{bottom:15px;right:17px}
+.moon{width:104px;height:104px;margin:0 auto 18px;position:relative;border-radius:50%;background:var(--gold);box-shadow:0 0 25px #e8ca7b88,0 0 65px #e8ca7b33}
+.moon:after{content:"";position:absolute;width:91px;height:91px;border-radius:50%;background:#10294b;left:28px;top:-9px}
+.kicker{font-size:12px;letter-spacing:.38em;color:var(--gold);text-transform:uppercase;margin:12px 0}
+h1{font-weight:400;font-size:clamp(38px,10vw,58px);letter-spacing:.08em;color:var(--gold);margin:8px 0 0;text-shadow:0 0 18px #e8ca7b44}
+.number{font-size:82px;line-height:1;color:var(--gold);margin:4px 0 14px;text-shadow:0 0 24px #e8ca7b66}
+.subtitle{font-size:17px;line-height:1.6;color:#f6e9c9;max-width:350px;margin:0 auto 25px}
+.rule{height:1px;width:70%;margin:22px auto;background:linear-gradient(90deg,transparent,var(--gold2),transparent)}
+.date{font-size:23px;letter-spacing:.12em;color:var(--gold);margin:7px 0}
+.time{font-size:19px;letter-spacing:.14em;margin:10px 0 20px}
+.venue{font-size:21px;color:var(--gold);margin:8px 0}
+.address{font-family:Arial,sans-serif;font-size:13px;line-height:1.6;color:#d9d5c8}
+.actions{display:flex;flex-direction:column;gap:12px;margin:26px auto 0;max-width:300px}
+a.btn{display:block;text-decoration:none;border:1px solid var(--gold);padding:13px 18px;border-radius:30px;color:var(--gold);font:600 12px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;transition:.2s}
+a.btn.primary{background:linear-gradient(120deg,#e8ca7b,#b89142);color:#07152f}
+a.btn:hover{transform:translateY(-2px);box-shadow:0 7px 22px #e8ca7b33}
+.footer{font-size:13px;color:#d9c99f;margin-top:28px;font-style:italic}
+@media(max-width:390px){.invite{padding:40px 20px 32px}.moon{width:85px;height:85px}.moon:after{width:76px;height:76px;left:23px;top:-7px}.number{font-size:70px}}
+</style>
+</head>
+<body>
+<div class="sky" id="sky"></div>
+<main class="page">
+<section class="invite" aria-label="Invitación a los quince años de Valentina">
+  <div class="moon" aria-hidden="true"></div>
+  <p class="kicker">Una noche para brillar</p>
+  <p class="kicker">Estás invitado a celebrar</p>
+  <h1>VALENTINA</h1>
+  <div class="number">XV</div>
+  <p class="subtitle">Hay momentos que se vuelven eternos cuando los compartimos con las personas que queremos.</p>
+  <div class="rule"></div>
+  <div class="date">13 · FEBRERO · 2027</div>
+  <div class="time">20:30 HS</div>
+  <div class="rule"></div>
+  <div class="venue">Quincho Neumeyer</div>
+  <div class="address">Chaco · San Martín de los Andes<br>Neuquén, Argentina</div>
+  <div class="actions">
+    <a class="btn primary" href="https://maps.app.goo.gl/BP3BCM2fvbXGDa1E9?g_st=ic" target="_blank" rel="noopener">Cómo llegar</a>
+    <a class="btn" href="https://wa.me/5492944608825?text=Hola%2C%20confirmo%20mi%20asistencia%20a%20los%2015%20de%20Valentina." target="_blank" rel="noopener">Confirmar asistencia</a>
+  </div>
+  <p class="footer">¡Te esperamos para compartir una noche inolvidable!</p>
+</section>
+</main>
+<script>
+const sky=document.getElementById('sky');
+for(let i=0;i<95;i++){
+ const s=document.createElement('span');s.className='star';
+ s.style.left=(Math.random()*100)+'%';s.style.top=(Math.random()*100)+'%';
+ s.style.animationDelay=(Math.random()*4)+'s';
+ s.style.animationDuration=(2+Math.random()*3)+'s';
+ if(Math.random()>.8){s.style.width='3px';s.style.height='3px'}
+ sky.appendChild(s);
+}
+</script>
+</body>
+</html>
