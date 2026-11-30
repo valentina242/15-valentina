@@ -32,6 +32,10 @@ h1{font-weight:400;font-size:clamp(38px,10vw,58px);letter-spacing:.08em;color:va
 a.btn{display:block;text-decoration:none;border:1px solid var(--gold);padding:13px 18px;border-radius:30px;color:var(--gold);font:600 12px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;transition:.2s}
 a.btn.primary{background:linear-gradient(120deg,#e8ca7b,#b89142);color:#07152f}
 a.btn:hover{transform:translateY(-2px);box-shadow:0 7px 22px #e8ca7b33}
+.music{margin:24px auto 0;max-width:360px;padding:16px 14px;border:1px solid rgba(232,202,123,.45);border-radius:14px;background:rgba(3,12,28,.55)}
+.music-title{color:var(--gold);font-size:13px;letter-spacing:.18em;text-transform:uppercase;margin:0 0 12px}
+.music-frame{width:100%;aspect-ratio:16/9;border:0;border-radius:9px;display:block;background:#000}
+.music-note{font:12px/1.5 Arial,sans-serif;color:#d9d5c8;margin:10px 2px 0}
 .footer{font-size:13px;color:#d9c99f;margin-top:28px;font-style:italic}
 @media(max-width:390px){.invite{padding:40px 20px 32px}.moon{width:85px;height:85px}.moon:after{width:76px;height:76px;left:23px;top:-7px}.number{font-size:70px}}
 </style>
@@ -52,6 +56,11 @@ a.btn:hover{transform:translateY(-2px);box-shadow:0 7px 22px #e8ca7b33}
   <div class="rule"></div>
   <div class="venue">Quincho Neumeyer</div>
   <div class="address">Chaco · San Martín de los Andes<br>Neuquén, Argentina</div>
+  <div class="music">
+    <p class="music-title">Nuestra canción · KOKO</p>
+    <iframe class="music-frame" src="https://www.youtube-nocookie.com/embed/kuPZD7uEJPo?rel=0" title="KOKO - Omar Courtz (Lyric Video oficial)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <p class="music-note">Tocá reproducir para escuchar la canción.</p>
+  </div>
   <div class="actions">
     <a class="btn primary" href="https://maps.app.goo.gl/BP3BCM2fvbXGDa1E9?g_st=ic" target="_blank" rel="noopener">Cómo llegar</a>
     <a class="btn" href="https://wa.me/5492944608825?text=Hola%2C%20confirmo%20mi%20asistencia%20a%20los%2015%20de%20Valentina." target="_blank" rel="noopener">Confirmar asistencia</a>
