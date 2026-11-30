@@ -77,10 +77,9 @@ a.btn:hover{transform:translateY(-2px);box-shadow:0 7px 22px #e8ca7b33}
   <div class="venue">Quincho Neumeyer</div>
   <div class="address">Chaco · San Martín de los Andes<br>Neuquén, Argentina</div>
   <div class="music">
-    <p class="music-title">Nuestra canción · CLOCKS</p>
-    <iframe id="song" class="music-frame" src="https://www.youtube.com/watch?v=Out_HqqCMoc" title="
-Coldplay Clocks Instrumental Official" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-    <p class="music-note">Clocks · Coldplay</p>
+    <p class="music-title">Nuestra canción</p>
+    <iframe id="song" class="music-frame" src="https://www.youtube-nocookie.com/embed/Out_HqqCMoc?rel=0" title="Canción elegida para los 15 de Valentina" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <p class="music-note">La canción elegida para celebrar los 15 de Valentina</p>
   </div>
   <div class="actions">
     <a class="btn primary" href="https://maps.app.goo.gl/BP3BCM2fvbXGDa1E9?g_st=ic" target="_blank" rel="noopener">Cómo llegar</a>
@@ -94,7 +93,7 @@ const enterButton=document.getElementById('enterButton');
 const welcome=document.getElementById('welcome');
 const song=document.getElementById('song');
 enterButton.addEventListener('click',()=>{
-  song.src='https://www.youtube-nocookie.com/embed/d020hcWA_Wg?autoplay=1&rel=0';
+  song.src='https://www.youtube-nocookie.com/embed/Out_HqqCMoc?autoplay=1&rel=0';
   welcome.style.display='none';
 });
 const sky=document.getElementById('sky');
